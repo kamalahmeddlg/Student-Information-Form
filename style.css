@@ -1,0 +1,28 @@
+body {
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    border-radius: 1rem;
+    max-width: 700px;
+    width: 100%;
+}
+
+.card-title {
+    font-weight: 700;
+    color: #343a40;
+}
+
+#output {
+    display: none;
+    border: 1px dashed #ced4da;
+}
+
+.list-group-item {
+    background-color: transparent;
+    border-color: #e9ecef;
+}
